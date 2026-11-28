@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="BIOS-TECH - Assistência técnica para computadores.">
+
+    <title>{% block title %}BIOS-TECH | Assistência técnica{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/estilo_base.css') }}">
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='assets/img/favicon.ico') }}" type="image/x-icon">
+
+    {% block head %}{% endblock %}
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+
+            <a href="/" class="marca">
+                <img src="{{ url_for('static', filename='assets/img/logo.png') }}"
+                     alt="BIOS-TECH - Assistência técnica para computadores">
+            </a>
+
+        </div>
+    </header>
+
+    <nav class="menu" aria-label="Menu principal">
+        <div class="container menu-conteudo">
+
+            <a href="/">Início</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
+            <a href="/contato">Contato</a>
+
+        </div>
+    </nav>
+
+    <main class="conteudo-principal">
+        <div class="container">
+
+            {% block body %}{% endblock %}
+
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+
+            <p>&copy; 2026 BIOS-TECH. Todos os direitos reservados.</p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
