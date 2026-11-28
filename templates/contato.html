@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block head %}
+<title>Contato</title>
+{% endblock %}
+
+{% block body %}
+    <h1>Entre em contato</h1>
+    <form action="/validarformulario" method="post" enctype="multipart/form-data">
+        <label for="nome">Nome completo:</label>
+        <input type="text" name="nome" id="nome" class="nome-form" placeholder="Digite seu nome completo: " required>
+        
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" class="email-form" placeholder="Digite seu email: " required>
+        
+        <label for="assunto">Escolha um serviço:</label>
+        <select name="assunto" class="opcao-form" id="assunto" required>
+            <option value="" selected disabled>Selecione um serviço</option>
+            <option value="Formatar">Formatar</option>
+            <option value="Instalar componentes">Instalar componentes</option>
+            <option value="Fazer manutenção preventiva">Fazer manutenção preventiva</option>
+            <option value="Fazer manutenção corretiva">Fazer manutenção corretiva</option>
+        </select>
+
+        <label for="msg">Mensagem:</label>
+        <textarea name="msg" id="msg" placeholder="Digite o seu problema" class="msg-form" required></textarea>
+
+        <label for="arquivos">Anexar imagem (opcional):</label>
+        <input type="file" name="arquivos" class="botao-arquivos" id="arquivos" accept="image/*" multiple>
+
+        <div class="campo-extra" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off"/>
+        </div>
+
+        <input type="submit" value="Enviar" class="enviar">
+    </form>
+
+    <script src="{{ url_for('static', filename='assets/js/scripts.js') }}"></script>
+{% endblock %}
