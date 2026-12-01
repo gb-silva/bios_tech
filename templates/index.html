@@ -5,5 +5,25 @@
 {% endblock %}
 
 {% block body %}
-<h1>Início</h1>
+<h1>Bem vindo à BIOS-TECH!</h1>
+<p>
+    Oferecemos serviços de assistência técnica
+    para computadores, com foco em manutenção, instalação de componentes
+    e resolução de problemas de hardware e software.
+</p>
+<p> Sabemos como um computador é importante no dia a dia, seja para
+    trabalhar, estudar ou se divertir. Por isso, buscamos oferecer
+    soluções adequadas para cada necessidade, sempre priorizando
+    a qualidade e o cuidado com os equipamentos.
+</p>
+<p>
+    Está enfrentando algum problema com seu computador ou deseja
+    realizar uma manutenção? Entre em contato conosco e solicite
+    um atendimento!
+</p>
+<div class="caixa-servicos">
+    <p>Precisa de assistência técnica?</p>
+    <p>Confira todos os serviços oferecidos pela BIOS-TECH.</p>
+    <a href="{{ url_for('pagina_servicos') }}">Conheça nossos serviços</a>
+</div>
 {% endblock %}

@@ -5,5 +5,69 @@
 {% endblock %}
 
 {% block body %}
-<h1>Serviços</h1>
+<h1>Nossos serviços</h1>
+
+<div class="grade-servicos">
+    <article class="servico">
+        <div class="zoom">
+            <img src="{{ url_for('static', filename='assets/img/manutencao_corretiva.jpg') }}" alt="Manutenção corretiva em computador">
+        </div>
+
+        <h2>Manutenção corretiva</h2>
+        <p>
+            Identificação e resolução de falhas que comprometem
+            o funcionamento do computador, incluindo problemas
+            de hardware, superaquecimento e travamentos.
+        </p>
+    </article>
+
+    <article class="servico">
+        <div class="zoom">
+            <img src="{{ url_for('static', filename='assets/img/manutencao_preventiva.jpg') }}" alt="Limpeza interna de computador">
+        </div>
+
+        <h2>Manutenção preventiva</h2>
+        <p>
+            Limpeza interna, remoção de poeira e verificação
+            dos componentes para preservar o desempenho e
+            prolongar a vida útil do equipamento.
+        </p>
+    </article>
+
+    <article class="servico">
+        <div class="zoom">
+            <img src="{{ url_for('static', filename='assets/img/instalacao_de_componentes.jpg') }}" alt="Instalação de componentes de computador">
+        </div>
+
+        <h2>Instalação de componentes</h2>
+        <p>
+            Instalação e substituição de componentes, como
+            memória RAM, SSDs, HDs, fontes e placas de vídeo.
+        </p>
+    </article>
+
+    <article class="servico">
+        <div class="zoom">
+            <img src="{{ url_for('static', filename='assets/img/formatacao_e_instalacao_de_softwares.jpg') }}" alt="Instalação de sistema operacional">
+        </div>
+        
+        <h2>Formatação e instalação de sistemas</h2>
+        <p>
+            Formatação de computadores, instalação e configuração
+            de sistemas operacionais, drivers e programas essenciais.
+        </p>
+    </article>
+
+    <article class="servico">
+        <div class="zoom">
+            <img src="{{ url_for('static', filename='assets/img/diagnostico_tecnico.jpg') }}" alt="Diagnóstico técnico de computador">
+        </div>
+
+        <h2>Diagnóstico técnico</h2>
+        <p>
+            Análise do equipamento para identificar possíveis
+            falhas e orientar sobre as soluções mais adequadas.
+        </p>
+    </article>
+</div>
 {% endblock %}
